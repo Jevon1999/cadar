@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bypass Upload Report - test.com</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f5f5f5; padding: 20px; line-height: 1.6; }
+.header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px; border-radius: 10px; margin-bottom: 20px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+.header h1 { font-size: 2.5em; margin-bottom: 10px; }
+.timestamp { opacity: 0.9; font-size: 0.9em; }
+.section { background: white; padding: 25px; margin-bottom: 20px; border-radius: 10px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+.section h2 { color: #333; margin-bottom: 15px; font-size: 1.5em; border-bottom: 3px solid #667eea; padding-bottom: 10px; }
+table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+table th, table td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+table th { background: #667eea; color: white; font-weight: 600; }
+table tr:hover { background: #f9f9f9; }
+code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; font-family: 'Courier New', monospace; }
+.success { color: #27ae60; font-weight: bold; }
+.fail { color: #e74c3c; font-weight: bold; }
+.critical { color: #f39c12; font-weight: bold; }
+.rce-yes { background: #d5f4e6; }
+.rce-no { background: #ffeaa7; }
+.rce-cell { font-weight: bold; text-align: center; }
+button { background: #667eea; color: white; border: none; padding: 8px 15px; border-radius: 5px; cursor: pointer; margin: 2px; font-size: 0.9em; transition: background 0.3s; }
+button:hover { background: #764ba2; }
+pre { background: #2d3436; color: #dfe6e9; padding: 20px; border-radius: 8px; overflow-x: auto; margin-top: 10px; }
+pre code { background: transparent; color: #dfe6e9; padding: 0; }
+.no-data { color: #7f8c8d; font-style: italic; padding: 20px; text-align: center; }
+.collapsed-section h2 { cursor: pointer; user-select: none; }
+.collapsed-section h2:hover { color: #667eea; }
+.toggle { float: right; transition: transform 0.3s; }
+.info { background: #e3f2fd; padding: 10px; border-radius: 5px; margin: 10px 0; color: #1976d2; }
+a { color: #667eea; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.commands { background: #f8f9fa; }
+@media print { body { background: white; } .section { box-shadow: none; page-break-inside: avoid; } }
+</style>
+</head>
+<body>
+    
+    <div class="header">
+        <h1>🎯 Bypass Upload Report</h1>
+        <p class="timestamp">Generated: 14 December 2025, 15:27:10</p>
+    </div>
+
+    
+    <div class="summary">
+        <h2>📊 Ringkasan</h2>
+        <table>
+            <tr><td><strong>Target URL</strong></td><td>test.com</td></tr>
+            <tr><td><strong>Tanggal</strong></td><td>14/12/2025 15:27:10</td></tr>
+            <tr><td><strong>Total Percobaan</strong></td><td>10</td></tr>
+            <tr><td><strong>Berhasil Upload</strong></td><td class="success">0</td></tr>
+            <tr><td><strong>Gagal Upload</strong></td><td class="fail">10</td></tr>
+            <tr><td><strong>Code Execution</strong></td><td class="critical">0</td></tr>
+            <tr><td><strong>HTTP Requests</strong></td><td>10</td></tr>
+            <tr><td><strong>Durasi</strong></td><td>10s</td></tr>
+        </table>
+    </div>
+
+    
+    <div class="section">
+        <h2>✅ Upload Berhasil</h2>
+        <p class="no-data">Tidak ada upload yang berhasil.</p>
+    </div>
+
+    
+    
+    
+    <div class="section config-section">
+        <h2>⚙️ Konfigurasi yang Digunakan</h2>
+        <table>
+            <tr><td><strong>URL</strong></td><td>test.com</td></tr>
+            <tr><td><strong>Cookie</strong></td><td>Tidak</td></tr>
+            <tr><td><strong>Field Input</strong></td><td>file</td></tr>
+            <tr><td><strong>POST Data</strong></td><td>Tidak</td></tr>
+            <tr><td><strong>Success Regex</strong></td><td>N/A</td></tr>
+            <tr><td><strong>Upload Path</strong></td><td>Not set</td></tr>
+            <tr><td><strong>Threads</strong></td><td>5</td></tr>
+            <tr><td><strong>Obfuscation Level</strong></td><td>N/A</td></tr>
+            <tr><td><strong>Delay</strong></td><td>0.2s</td></tr>
+        </table>
+    </div>
+
+    
+    <script>
+function copyText(text) {
+    navigator.clipboard.writeText(text).then(() => {
+        alert('Copied to clipboard!');
+    }).catch(err => {
+        console.error('Copy failed:', err);
+    });
+}
+
+function toggleSection(element) {
+    const content = element.nextElementSibling;
+    const toggle = element.querySelector('.toggle');
+    if (content.style.display === 'none') {
+        content.style.display = 'block';
+        toggle.textContent = '▲';
+    } else {
+        content.style.display = 'none';
+        toggle.textContent = '▼';
+    }
+}
+</script>
+</body>
+</html>

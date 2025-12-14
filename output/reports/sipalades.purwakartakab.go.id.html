@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bypass Upload Report - https://sipalades.purwakartakab.go.id/app/profile/save</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f5f5f5; padding: 20px; line-height: 1.6; }
+.header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px; border-radius: 10px; margin-bottom: 20px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+.header h1 { font-size: 2.5em; margin-bottom: 10px; }
+.timestamp { opacity: 0.9; font-size: 0.9em; }
+.section { background: white; padding: 25px; margin-bottom: 20px; border-radius: 10px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+.section h2 { color: #333; margin-bottom: 15px; font-size: 1.5em; border-bottom: 3px solid #667eea; padding-bottom: 10px; }
+table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+table th, table td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+table th { background: #667eea; color: white; font-weight: 600; }
+table tr:hover { background: #f9f9f9; }
+code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; font-family: 'Courier New', monospace; }
+.success { color: #27ae60; font-weight: bold; }
+.fail { color: #e74c3c; font-weight: bold; }
+.critical { color: #f39c12; font-weight: bold; }
+.rce-yes { background: #d5f4e6; }
+.rce-no { background: #ffeaa7; }
+.rce-cell { font-weight: bold; text-align: center; }
+button { background: #667eea; color: white; border: none; padding: 8px 15px; border-radius: 5px; cursor: pointer; margin: 2px; font-size: 0.9em; transition: background 0.3s; }
+button:hover { background: #764ba2; }
+pre { background: #2d3436; color: #dfe6e9; padding: 20px; border-radius: 8px; overflow-x: auto; margin-top: 10px; }
+pre code { background: transparent; color: #dfe6e9; padding: 0; }
+.no-data { color: #7f8c8d; font-style: italic; padding: 20px; text-align: center; }
+.collapsed-section h2 { cursor: pointer; user-select: none; }
+.collapsed-section h2:hover { color: #667eea; }
+.toggle { float: right; transition: transform 0.3s; }
+.info { background: #e3f2fd; padding: 10px; border-radius: 5px; margin: 10px 0; color: #1976d2; }
+a { color: #667eea; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.commands { background: #f8f9fa; }
+@media print { body { background: white; } .section { box-shadow: none; page-break-inside: avoid; } }
+</style>
+</head>
+<body>
+    
+    <div class="header">
+        <h1>🎯 Bypass Upload Report</h1>
+        <p class="timestamp">Generated: 14 December 2025, 15:51:40</p>
+    </div>
+
+    
+    <div class="summary">
+        <h2>📊 Ringkasan</h2>
+        <table>
+            <tr><td><strong>Target URL</strong></td><td>https://sipalades.purwakartakab.go.id/app/profile/save</td></tr>
+            <tr><td><strong>Tanggal</strong></td><td>14/12/2025 15:51:40</td></tr>
+            <tr><td><strong>Total Percobaan</strong></td><td>4000</td></tr>
+            <tr><td><strong>Berhasil Upload</strong></td><td class="success">0</td></tr>
+            <tr><td><strong>Gagal Upload</strong></td><td class="fail">4000</td></tr>
+            <tr><td><strong>Code Execution</strong></td><td class="critical">0</td></tr>
+            <tr><td><strong>HTTP Requests</strong></td><td>4000</td></tr>
+            <tr><td><strong>Durasi</strong></td><td>N/A</td></tr>
+        </table>
+    </div>
+
+    
+    <div class="section">
+        <h2>✅ Upload Berhasil</h2>
+        <p class="no-data">Tidak ada upload yang berhasil.</p>
+    </div>
+
+    
+    
+    <div class="section collapsed-section">
+        <h2 onclick="toggleSection(this)">❌ Upload Gagal (4000) [Klik untuk expand] <span class="toggle">▼</span></h2>
+        <div class="collapsible-content" style="display:none;">
+            <p class="info">Menampilkan 50 percobaan pertama yang gagal...</p>
+            <table class="results-table">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Filename</th>
+                        <th>MIME Type</th>
+                        <th>Reason</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td><code>profile_b67.php</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>2</td><td><code>DSC_440.php2</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>3</td><td><code>document_69.php4</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>4</td><td><code>file_x99.php1</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>5</td><td><code>scan73.php3</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>6</td><td><code>old_p90.php5</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>7</td><td><code>invoice_old.phtml</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>8</td><td><code>data_631.pht</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>9</td><td><code>doc_l40.PhP</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>10</td><td><code>final_g60.Php</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>11</td><td><code>file_759.pHp</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>12</td><td><code>file_45.pHp1</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>13</td><td><code>DSC_file.pHP2</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>14</td><td><code>document_copy.pHtMl</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>15</td><td><code>user_q69.PHp5</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>16</td><td><code>final_k24.php</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>17</td><td><code>user_818.php1</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>18</td><td><code>upload_doc.php2</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>19</td><td><code>invoice_697.php3</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>20</td><td><code>screenshot83.php4</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>21</td><td><code>invoice_337.php5</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>22</td><td><code>upload_new.phtml</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>23</td><td><code>upload_564.pht</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>24</td><td><code>document_file.Php</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>25</td><td><code>upload_avatar.PhP</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>26</td><td><code>invoice42.pHP2</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>27</td><td><code>DSC_img.pHp1</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>28</td><td><code>invoice_final.pHp</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>29</td><td><code>image_330.pHtMl</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>30</td><td><code>photo_407.PHp5</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>31</td><td><code>img_l56.php.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>32</td><td><code>document45.php1.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>33</td><td><code>file_user.php2.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>34</td><td><code>file_avatar.php3.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>35</td><td><code>photo61.php4.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>36</td><td><code>backup_j60.phtml.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>37</td><td><code>data_629.PhP.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>38</td><td><code>old_t27.Php.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>39</td><td><code>temp72.php5.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>40</td><td><code>pic_y36.pht.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>41</td><td><code>file33.pHp.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>42</td><td><code>backup_f93.pHp1.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>43</td><td><code>receipt_new.pHP2.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>44</td><td><code>test67.pHtMl.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>45</td><td><code>picture_770.PHp5.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>46</td><td><code>photo_j49.php.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>47</td><td><code>report_462.php1.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>48</td><td><code>pic_e60.php2.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>49</td><td><code>backup85.php4.jpg</code></td><td>N/A</td><td>Unknown</td></tr><tr><td>50</td><td><code>upload58.php3.jpg</code></td><td>N/A</td><td>Unknown</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    
+    <div class="section config-section">
+        <h2>⚙️ Konfigurasi yang Digunakan</h2>
+        <table>
+            <tr><td><strong>URL</strong></td><td>https://sipalades.purwakartakab.go.id/app/profile/save</td></tr>
+            <tr><td><strong>Cookie</strong></td><td>Ya</td></tr>
+            <tr><td><strong>Field Input</strong></td><td>avatar</td></tr>
+            <tr><td><strong>POST Data</strong></td><td>Tidak</td></tr>
+            <tr><td><strong>Success Regex</strong></td><td>success</td></tr>
+            <tr><td><strong>Upload Path</strong></td><td>Not set</td></tr>
+            <tr><td><strong>Threads</strong></td><td>5</td></tr>
+            <tr><td><strong>Obfuscation Level</strong></td><td>5</td></tr>
+            <tr><td><strong>Delay</strong></td><td>0.2s</td></tr>
+        </table>
+    </div>
+
+    
+    <script>
+function copyText(text) {
+    navigator.clipboard.writeText(text).then(() => {
+        alert('Copied to clipboard!');
+    }).catch(err => {
+        console.error('Copy failed:', err);
+    });
+}
+
+function toggleSection(element) {
+    const content = element.nextElementSibling;
+    const toggle = element.querySelector('.toggle');
+    if (content.style.display === 'none') {
+        content.style.display = 'block';
+        toggle.textContent = '▲';
+    } else {
+        content.style.display = 'none';
+        toggle.textContent = '▼';
+    }
+}
+</script>
+</body>
+</html>
